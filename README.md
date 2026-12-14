@@ -156,8 +156,8 @@ Every variable is documented in [backend/.env.example](backend/.env.example) and
 
 ## Author
 
-Designed and built by **Udit Singh Chauhan** · [GitHub](https://github.com/UditSinghChauhan) · [LinkedIn](https://www.linkedin.com/in/udit-singh-31382137a/)
+Designed and built by **Udit Singh** · [GitHub](https://github.com/UditSinghChauhan) · [LinkedIn](https://www.linkedin.com/in/udit-singh-31382137a/)
 
 ## License
 
-[MIT](LICENSE) © 2026 Udit Singh Chauhan
+[MIT](LICENSE) © 2026 Udit Singh
