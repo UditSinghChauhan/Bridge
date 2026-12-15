@@ -173,7 +173,7 @@ export default function LandingPage() {
                         <a href={LINKEDIN_URL} target="_blank" rel="noreferrer">LinkedIn</a>
                     </nav>
                     <p className={styles.credit}>
-                        Designed and built by <a href={AUTHOR_URL} target="_blank" rel="noreferrer">Udit Singh Chauhan</a>
+                        Designed and built by <a href={AUTHOR_URL} target="_blank" rel="noreferrer">Udit Singh</a>
                     </p>
                 </footer>
             </div>

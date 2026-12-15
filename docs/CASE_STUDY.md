@@ -1,6 +1,6 @@
 # Bridge: case study
 
-Bridge is a video-calling app for small teams where ending a call produces a written recap: a one-sentence summary, action items with owners, key points, topics and the full transcript, for everyone who was there. Designed and built end to end by Udit Singh Chauhan.
+Bridge is a video-calling app for small teams where ending a call produces a written recap: a one-sentence summary, action items with owners, key points, topics and the full transcript, for everyone who was there. Designed and built end to end by Udit Singh.
 
 This document holds the portfolio material that used to live on the landing page (Engineering, Decisions, Verified, the facts panel) and on the `/design-notes` route. Both were removed from the site in landing v3 (`docs/LANDING_V3.md`) because they are documentation, not product marketing. Nothing here is invented: every fact is from the repository, its history, `DESIGN.md` or `ARCHITECTURE.md`.
 
